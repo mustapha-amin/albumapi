@@ -1,6 +1,6 @@
 package data
 
-import "gohttp/models"
+import "albumapi/models"
 
 var Albums = []models.Album{
 	// Michael Jackson

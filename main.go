@@ -1,7 +1,7 @@
 package main
 
 import (
-	"gohttp/handlers"
+	"albumapi/handlers"
 
 	"github.com/gin-gonic/gin"
 )

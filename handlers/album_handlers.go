@@ -1,9 +1,9 @@
 package handlers
 
 import (
-	"gohttp/data"
-	"gohttp/models"
-	"gohttp/utils"
+	"albumapi/data"
+	"albumapi/models"
+	"albumapi/utils"
 	"net/http"
 	"slices"
 	"strconv"
@@ -11,6 +11,7 @@ import (
 
 	"github.com/gin-gonic/gin"
 )
+
 func GetAlbums(c *gin.Context) {
 	artist := c.Query("artist")
 	price := c.Query("price")

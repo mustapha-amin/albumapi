@@ -1,4 +1,4 @@
-module gohttp
+module albumapi
 
 go 1.26.2
 
