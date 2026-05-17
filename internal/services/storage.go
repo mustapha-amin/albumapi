@@ -1,8 +1,8 @@
-package data
+package services
 
-import "albumapi/models"
+import "albumapi/internal/models"
 
-var Albums = []models.Album{
+var albums = []models.Album{
 	// Michael Jackson
 	{
 		ID:     "1",
