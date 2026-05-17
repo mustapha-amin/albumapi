@@ -1,0 +1,41 @@
+# Binaries
+/bin/
+/build/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+.gocache
+
+# Go test / coverage
+*.out
+coverage.txt
+
+# Dependency directory (only if you vendor)
+vendor/
+
+# Go modules cache (rarely needed, but safe in some setups)
+go.sum.backup
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Air (hot reload tool for Gin)
+tmp/
+.air.toml
